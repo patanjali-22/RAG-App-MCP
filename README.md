@@ -1,7 +1,5 @@
 # Below are useful info to host this Agentic RAG app using MCP
 
-_Note: Please refer to the video ('Building Agentic RAG using MCP') on my [youtube channel](youtube.com/@machinelearningplus) for a complete walkthrough._ 
-
 ## Step 1: Start the Qdrant container
 
 Start the QDrant container
